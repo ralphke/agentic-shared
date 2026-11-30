@@ -13,6 +13,10 @@ body:
         
         Fill in this form to submit a new idea to the autonomous SDLC pipeline.
         The **Product Owner Agent** will transform this into an OpenSPEC proposal.
+
+        Before proposal capture, you may run `/brainstorming` to examine the
+        problem, assumptions, outcomes, and boundaries with Socratic questions.
+        This optional step does not approve or create repository artifacts.
         
         > **Tip:** The more detail you provide, the faster the agent can proceed
         > without asking clarifying questions.

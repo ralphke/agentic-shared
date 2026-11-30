@@ -78,6 +78,39 @@ complete proposal without additional human input.
 
 ---
 
+### Requirement: Optional Socratic Brainstorming
+
+Idea capture MUST offer Socratic brainstorming when guided challenge would
+clarify a raw idea's assumptions, outcomes, users, boundaries, or alternatives.
+The requester MUST opt in; brainstorming MUST remain conversational and
+read-only until a separate explicit capture decision.
+
+#### Scenario: Requester opts into brainstorming
+
+- GIVEN a raw idea has material assumptions or unresolved tradeoffs
+- WHEN the requester invokes or accepts the `brainstorming` skill
+- THEN the agent asks focused, open-ended questions one at a time
+- AND direct explanations are withheld unless the requester is stuck or asks
+  for clarification
+- AND no OpenSpec or repository artifacts are created by brainstorming
+- AND the resulting synthesis is handed to idea-to-spec
+
+#### Scenario: Requester declines brainstorming
+
+- GIVEN idea intake offers optional Socratic brainstorming
+- WHEN the requester declines or asks to continue directly
+- THEN intake continues with ordinary focused clarification
+- AND the Pre-Capture Intake Decision is still required before any write
+
+#### Scenario: Brainstorming is paused
+
+- GIVEN a brainstorming conversation is incomplete
+- WHEN the requester pauses, defers, or does not answer
+- THEN capture remains paused
+- AND silence or partial brainstorming is not treated as Proceed or acceptance
+
+---
+
 ### Requirement: Proposal Structure
 
 Every `proposal.md` MUST follow the repository OpenSpec proposal format and

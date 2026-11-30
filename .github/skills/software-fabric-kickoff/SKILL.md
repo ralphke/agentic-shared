@@ -48,8 +48,11 @@ store, commands act on the nearest local `openspec/` root.
 ## Workflow
 
 1. Assess the user's idea and resolve the Pre-Capture Intake Decision first.
-   Only after Proceed, invoke `openspec-propose` to create planning artifacts,
-   obtaining proposal acceptance before design.
+   Offer the optional `brainstorming` skill before resolving Proceed when the
+   idea has material assumptions or tradeoffs to examine. A decline or an
+   unanswered offer does not authorize capture. Brainstorming is conversational
+   and read-only; only after explicit Proceed, invoke `openspec-propose` to
+   create planning artifacts, obtaining proposal acceptance before design.
 2. Confirm the proposal identifies scope, scenarios, acceptance criteria, and
    applicable legal/IP risk. Record `## UX Applicability` with boolean
    `required` and scope-backed `reason`. Route visual work through `ux-design`
