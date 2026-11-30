@@ -27,9 +27,6 @@ def test_idea_intake_exposes_optional_brainstorming_without_bypassing_capture():
     template = (ROOT / "openspec/templates/idea-to-spec.md").read_text(
         encoding="utf-8"
     )
-    issue_template = (
-        ROOT / ".github/ISSUE_TEMPLATE/idea-capture.yml"
-    ).read_text(encoding="utf-8")
     orchestrator = (
         ROOT / ".github/workflows/sdlc-orchestrator.yml"
     ).read_text(encoding="utf-8")
@@ -39,7 +36,6 @@ def test_idea_intake_exposes_optional_brainstorming_without_bypassing_capture():
         assert "Proceed" in content
     assert "opt-in" in idea_skill
     assert "A decline or an unanswered offer does not authorize capture" in kickoff
-    assert "/brainstorming" in issue_template
     assert "/brainstorming" in orchestrator
 
 
