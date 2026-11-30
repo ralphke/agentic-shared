@@ -21,9 +21,9 @@ def test_idea_intake_exposes_optional_brainstorming_without_bypassing_capture():
     idea_skill = (ROOT / ".github/skills/idea-to-spec/SKILL.md").read_text(
         encoding="utf-8"
     )
-    kickoff = (
+    kickoff = " ".join((
         ROOT / ".github/skills/software-fabric-kickoff/SKILL.md"
-    ).read_text(encoding="utf-8")
+    ).read_text(encoding="utf-8").split())
     template = (ROOT / "openspec/templates/idea-to-spec.md").read_text(
         encoding="utf-8"
     )
