@@ -35,6 +35,8 @@ jobs:
                 'Your idea has been received for assessment, not repository capture.',
                 '',
                 '**Next step:** The Product Owner Agent will assess it and offer Proceed, Defer, or Do not pursue before any repository writes.',
+                'Optionally run `/brainstorming` first to challenge the idea with one thoughtful, open-ended question at a time.',
+                'Brainstorming is conversational and read-only; declining or pausing it creates no repository files.',
                 'A raw idea, label, priority, or kickoff alone does not authorize capture. Missing input pauses capture.',
                 'Defer or rejection writes no repository files, never deletes existing work, and is not successful archive.',
                 'An explicit request to create named repository artifacts counts as Proceed; do not repeat that decision at handoff.',

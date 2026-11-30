@@ -31,11 +31,17 @@ Use this skill when a user submits:
 2. **Generate slug** — Convert title to kebab-case (e.g., "add csv export" →
    `add-csv-export`)
 3. **Validate slug** — Ensure kebab-case, 3–50 chars, starts with letter
-4. **Load composition guide and assess** — Read
-   `openspec/templates/idea-to-spec.md`; clarify material ambiguity before any
-   capture, asking ≤ 3 focused questions. Keep the idea and draft proposal in
-   conversation or session storage.
-5. **Pre-Capture Intake Decision** — Follow
+4. **Offer optional Socratic brainstorming** — Before ordinary clarification,
+   offer the `brainstorming` skill when the idea would benefit from examining
+   assumptions, outcomes, boundaries, or alternatives. Treat it as opt-in; do
+   not force it for every idea or repeat the offer after a decline. Brainstorming
+   stays in conversation or session storage and never writes repository files.
+5. **Load composition guide and assess** — Read
+   `openspec/templates/idea-to-spec.md`. If brainstorming was declined or
+   completed, clarify any remaining material ambiguity before capture, asking
+   ≤ 3 focused questions. Keep the idea and draft proposal in conversation or
+   session storage.
+6. **Pre-Capture Intake Decision** — Follow
    `.github/instructions/openspec-workflow.instructions.md`. Offer Proceed,
    Defer, or Do not pursue. Missing input pauses capture. Defer or rejection
    means no repository writes, sync, archive, task completion, or deletion of
@@ -43,13 +49,13 @@ Use this skill when a user submits:
    Proceed; do not repeat the decision at handoff. An issue, priority, or raw
    idea alone does not. Proceed is not proposal/spec acceptance or permission
    to implement.
-6. **Capture after Proceed** — Use `openspec-propose` prerequisites, selected
+7. **Capture after Proceed** — Use `openspec-propose` prerequisites, selected
    root, and schema paths to scaffold with `openspec new change "<slug>"`.
    Obtain proposal instructions with
    `openspec instructions proposal --change "<slug>" --json`. Never hand-create
    a change directory or initialize implicitly. Capture only the proposal
    within this skill's scope.
-7. **Write proposal.md** — Compose the returned `template` and `instruction` as
+8. **Write proposal.md** — Compose the returned `template` and `instruction` as
    the schema-owned core with the Software Fabric extensions in
    `openspec/templates/idea-to-spec.md`. Include scope, non-goals, at least
    three product scenarios with one unhappy path, at least three binary
@@ -58,12 +64,12 @@ Use this skill when a user submits:
    one delta spec path. Do not emit the legacy `Intent` or `Affected Domains`
    headings in a new proposal. If the sources cannot be reconciled, stop and
    report the conflict.
-8. **Obtain proposal acceptance** — Present the proposal. Only after explicit
+9. **Obtain proposal acceptance** — Present the proposal. Only after explicit
    acceptance, label an existing handoff PR `stage:ux` if visual, otherwise
    `stage:design`; keep the source idea issue
    labelled `stage:proposal`. Do not create a PR unless asked. No design or
    implementation before its applicable acceptance and planning prerequisites.
-9. **Confirm** — Comment with link to `proposal.md`
+10. **Confirm** — Comment with link to `proposal.md`
 
 ---
 
@@ -71,6 +77,8 @@ Use this skill when a user submits:
 
 - [ ] Explicit Proceed preceded the first repository write; deferred/rejected
       intake has no repository artifacts or successful archive claim
+- [ ] Brainstorming was optional, read-only, and completed or declined before
+      proposal capture
 - [ ] The CLI schema core and all required Software Fabric extensions are
       present, including UX Applicability, Build / Buy / Vibe, and applicable
       Legal / IP Notes

@@ -5,10 +5,12 @@ selected OpenSpec schema.
 
 ## Before Capture
 
-1. Assess the idea outside the worktree and clarify material ambiguity with no
-   more than three focused questions.
-2. Offer **Proceed**, **Defer**, or **Do not pursue**.
-3. Write nothing until the requester explicitly chooses Proceed or asks to
+1. Offer the optional `brainstorming` skill when the idea would benefit from
+   Socratic challenge. Do not start it without an explicit request or opt-in.
+2. Assess the idea outside the worktree and clarify remaining material ambiguity
+   with no more than three focused questions.
+3. Offer **Proceed**, **Defer**, or **Do not pursue**.
+4. Write nothing until the requester explicitly chooses Proceed or asks to
    create the named planning artifacts. Capture authorization is not proposal
    or implementation approval.
 
